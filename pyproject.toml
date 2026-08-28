@@ -1,0 +1,20 @@
+[project]
+name = "sba-928-market-research"
+version = "1.0.0"
+description = "SBA 928 - Enhancing Market Research with AI Prompt Engineering using FLAN-T5-small fine-tuning, model evaluation, bias analysis, and fairness strategies."
+readme = "README.md"
+requires-python = ">=3.12"
+
+dependencies = [
+    "accelerate>=1.14.0",
+    "datasets>=4.0.0",
+    "numpy>=2.0.0",
+    "pandas>=2.3.0",
+    "scikit-learn>=1.9.0",
+    "sentencepiece>=0.2.2",
+    "torch>=2.13.0",
+    "transformers==4.46.3",
+]
+
+[tool.uv]
+package = false

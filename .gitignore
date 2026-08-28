@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Training checkpoints
+flan-market-research/
+
+# Large fine-tuned model weights
+flan-market-research-final/model.safetensors
+
+# Optional cache
+.cache/
